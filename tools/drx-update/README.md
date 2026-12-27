@@ -1,7 +1,10 @@
 # drx-update
 
-Atualizador gráfico em Bash + YAD + Polkit para base Debian. Mostra o log do APT ao vivo e detecta necessidade de reinicialização.
+Atualizador gráfico em Bash + YAD + Polkit, com log do APT ao vivo e aviso de reinicialização quando o sistema pede.
 
-## Instalação
+Esta pasta recebe o código real vindo do ThinkPad de desenvolvimento:
 
-Instale o `.deb` da Release mais recente. O script-fonte fica nesta pasta para auditoria.
+- `drx-update` (script principal)
+- `drx-update-core` (núcleo executado com privilégio via Polkit)
+- `drx-update.desktop` (atalho no menu)
+- Documento Gênesis (histórico e decisões da ferramenta)

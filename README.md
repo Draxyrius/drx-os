@@ -1,21 +1,42 @@
 # DRX OS
 
-Debian 13 otimizado para o usuário final, em caminho de distribuição madura. Anti-obsolescência, economia circular e produtividade sem distrações.
+O DRX OS é um projeto independente em desenvolvimento (Beta), baseado no Debian 13 (Trixie) com Xfce 4.20. Nasceu com um objetivo simples: ajudar pessoas, escolas e ambientes de trabalho a manterem seus computadores vivos, livres de telemetria, travas comerciais e obsolescência forçada.
+
+**Tecnologia livre. Sem descarte, sem opressão.**
+
+A máquina mais verde é aquela que já existe.
 
 ## Edições
 
-- **DRX OS (Xfce 4.20)**: escritório e setor público, hardware legado capaz.
-- **DRX Light (LXQt/Openbox)**: hardware ultra legado.
+- **DRX OS** (Xfce 4.20): edição principal para estações de trabalho e órgãos públicos.
+- **DRX Light** (LXQt): em breve, para hardware severamente obsoleto.
 
 ## Baixar
 
-ISO e pacotes `.deb` ficam em **Releases**, nunca no histórico do Git. Verifique o SHA-256 antes de instalar.
+A ISO do Beta será publicada em [Releases](https://github.com/Draxyrius/drx-os/releases), com arquivo de somas SHA-256 para verificação. Espelho SourceForge em preparação.
+
+## Documentação
+
+Toda a documentação vive em Markdown dentro de `docs/`, sem Wiki:
+
+- [Manifesto](docs/manifesto.md)
+- [Arquitetura](docs/arquitetura.md)
+- [Terminal Dev DRX](docs/terminal-dev.md)
+- [Instalação](docs/instalacao.md)
+- [Hardware testado](docs/hardware-testado.md)
+
+## Ferramentas
+
+Scripts próprios em `tools/`: `drx-update`, `drx-theme-sync`, `drx-killer` e `drx-terminal`.
 
 ## Comunidade
 
-- Dúvidas e conversa: **Discussions**
-- Bug reproduzível e teste de hardware: **Issues** com os modelos prontos
+Defeito reproduzível e teste de hardware vão para as [Issues](https://github.com/Draxyrius/drx-os/issues), com modelo pronto.
 
 ## Licença
 
-Código e scripts: GPL (a confirmar). Marca, logo e nome Draxyrius/DRX OS: reservados.
+Código e scripts sob a GNU General Public License v3.0 (GPLv3), no arquivo `LICENSE`.
+
+Os nomes "DRX OS" e "Draxyrius", o logotipo do dragão e a identidade visual são marcas do projeto e não são licenciados pela GPLv3. Você pode usar, estudar, modificar e redistribuir o código nos termos da licença, mas não pode apresentar versões modificadas como se fossem o DRX OS oficial.
+
+A reserva das marcas "DRX OS" e "Draxyrius" está detalhada em [NOTICE.md](NOTICE.md).
