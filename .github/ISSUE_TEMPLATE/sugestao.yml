@@ -1,0 +1,8 @@
+name: Sugestão
+description: Ideia de melhoria concreta
+labels: [melhoria]
+body:
+  - type: textarea
+    id: ideia
+    attributes: {label: Qual é a ideia e que problema ela resolve?}
+    validations: {required: true}
