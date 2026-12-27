@@ -1,0 +1,19 @@
+name: Teste de hardware
+description: Resultado de teste em máquina real
+labels: [hardware, precisa-de-teste]
+body:
+  - type: input
+    id: maquina
+    attributes: {label: Modelo da máquina}
+    validations: {required: true}
+  - type: input
+    id: cpu-ram
+    attributes: {label: CPU e RAM}
+    validations: {required: true}
+  - type: dropdown
+    id: edicao
+    attributes: {label: Edição, options: [Xfce, Light]}
+  - type: textarea
+    id: resultado
+    attributes: {label: O que funcionou e o que falhou?}
+    validations: {required: true}
