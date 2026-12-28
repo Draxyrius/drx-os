@@ -1,0 +1,93 @@
+collection: DRX OS Wallpapers Beta 12 v3
+resolution: 1920x1080
+format: JPEG
+total_bytes: 1364616
+license_status: a definir pelo projeto
+notes: Imagens de referência enviadas por Rodrigo foram usadas como família visual; arquivos finais produzidos para o DRX OS e otimizados para ISO.
+
+wallpapers:
+  - file: drx-01-dragao-neon-metalico.jpg
+    title: Dragão Neon Metálico
+    author: Draxyrius Tech
+    source: arte do projeto DRX OS
+    license: a definir pelo projeto
+    profile: escuro
+    bytes: 195124
+    modified: letreiro alterado para DRX OS Linux Distribution
+  - file: drx-02-onda-seda-petrol.jpg
+    title: Onda de Seda Petrol
+    author: Draxyrius Tech
+    source: arte produzida para o DRX OS a partir de referência visual de ondas escuras
+    license: a definir pelo projeto
+    profile: escuro
+    bytes: 100915
+  - file: drx-03-duna-grafite.jpg
+    title: Duna Grafite
+    author: Draxyrius Tech
+    source: arte produzida para o DRX OS a partir de referência visual de onda grafite texturizada
+    license: a definir pelo projeto
+    profile: escuro corporativo
+    bytes: 162820
+  - file: drx-04-seda-clara.jpg
+    title: Seda Clara
+    author: Draxyrius Tech
+    source: arte produzida para o DRX OS a partir de referência visual de ondas brancas
+    license: a definir pelo projeto
+    profile: claro
+    bytes: 74827
+  - file: drx-05-marmore-liquido-petrol.jpg
+    title: Mármore Líquido Petrol
+    author: Draxyrius Tech
+    source: arte produzida para o DRX OS a partir de referência visual de pintura fluida
+    license: a definir pelo projeto
+    profile: escuro artístico
+    bytes: 289355
+  - file: drx-06-montanhas-petrol.jpg
+    title: Montanhas Petrol
+    author: Draxyrius Tech
+    source: arte procedural produzida para o DRX OS a partir de referência visual de paisagem minimalista
+    license: a definir pelo projeto
+    profile: escuro
+    bytes: 51737
+  - file: drx-07-dragao-discreto-grafite.jpg
+    title: Dragão Discreto Grafite
+    author: Draxyrius Tech
+    source: arte produzida para o DRX OS a partir do dragão oficial
+    license: a definir pelo projeto
+    profile: escuro corporativo
+    bytes: 148179
+  - file: drx-08-dragao-tema-claro.jpg
+    title: Dragão Tema Claro
+    author: Draxyrius Tech
+    source: arte produzida para o DRX OS a partir do dragão oficial e da seda clara
+    license: a definir pelo projeto
+    profile: claro
+    bytes: 114942
+  - file: drx-09-arco-escamas-petrol.jpg
+    title: Arco de Escamas Petrol
+    author: Draxyrius Tech
+    source: arte produzida para o DRX OS a partir de referência visual de lâminas arredondadas
+    license: a definir pelo projeto
+    profile: escuro minimalista
+    bytes: 46959
+  - file: drx-10-papel-dobrado-cinza.jpg
+    title: Papel Dobrado Cinza
+    author: Draxyrius Tech
+    source: arte produzida para o DRX OS a partir de referência visual de ondas brancas e cinzentas
+    license: a definir pelo projeto
+    profile: claro
+    bytes: 77501
+  - file: drx-11-horizonte-petrol.jpg
+    title: Horizonte Petrol
+    author: Draxyrius Tech
+    source: arte procedural produzida para o DRX OS
+    license: a definir pelo projeto
+    profile: escuro
+    bytes: 46276
+  - file: drx-12-alto-contraste-petrol.jpg
+    title: Alto Contraste Petrol
+    author: Draxyrius Tech
+    source: arte procedural produzida para o DRX OS
+    license: a definir pelo projeto
+    profile: alto contraste e baixa luminosidade
+    bytes: 55981

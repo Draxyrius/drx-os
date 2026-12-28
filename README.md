@@ -29,6 +29,11 @@ Toda a documentação vive em Markdown dentro de `docs/`, sem Wiki:
 
 Scripts próprios em `tools/`: `drx-update`, `drx-theme-sync`, `drx-killer` e `drx-terminal`.
 
+## Mídia do projeto
+
+- [Wallpapers do Beta](wallpapers/): coleção leve de 12 imagens em 1920×1080.
+- [Vídeos do dragão DRX](media/videos/): dois vídeos de conceito de 10 segundos com o dragão batendo as asas.
+
 ## Comunidade
 
 Defeito reproduzível e teste de hardware vão para as [Issues](https://github.com/Draxyrius/drx-os/issues), com modelo pronto.
