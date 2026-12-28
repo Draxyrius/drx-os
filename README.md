@@ -24,6 +24,7 @@ Toda a documentação vive em Markdown dentro de `docs/`, sem Wiki:
 - [Terminal Dev DRX](docs/terminal-dev.md)
 - [Instalação](docs/instalacao.md)
 - [Hardware testado](docs/hardware-testado.md)
+- [Apoie o projeto](docs/apoie.md)
 
 ## Ferramentas
 
@@ -37,6 +38,12 @@ Scripts próprios em `tools/`: `drx-update`, `drx-theme-sync`, `drx-killer` e `d
 ## Comunidade
 
 Defeito reproduzível e teste de hardware vão para as [Issues](https://github.com/Draxyrius/drx-os/issues), com modelo pronto.
+
+## Apoie o DRX OS
+
+Se o projeto ajudou você a manter um computador vivo, considere apoiar a manutenção dele. No Brasil, o canal principal é o Pix da Draxyrius Tecnologia. Fora do Brasil, o canal internacional está em ativação pelo GitHub Sponsors, com PayPal empresarial como alternativa.
+
+Detalhes, QR Code e Pix copia e cola em [docs/apoie.md](docs/apoie.md) e na [página de apoio](https://draxyrius.github.io/apoie/).
 
 ## Licenças e marcas
 
