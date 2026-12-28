@@ -38,10 +38,12 @@ Scripts próprios em `tools/`: `drx-update`, `drx-theme-sync`, `drx-killer` e `d
 
 Defeito reproduzível e teste de hardware vão para as [Issues](https://github.com/Draxyrius/drx-os/issues), com modelo pronto.
 
-## Licença
+## Licenças e marcas
 
 Código e scripts sob a GNU General Public License v3.0 (GPLv3), no arquivo `LICENSE`.
 
-Os nomes "DRX OS" e "Draxyrius", o logotipo do dragão e a identidade visual são marcas do projeto e não são licenciados pela GPLv3. Você pode usar, estudar, modificar e redistribuir o código nos termos da licença, mas não pode apresentar versões modificadas como se fossem o DRX OS oficial.
+Os wallpapers publicados em `wallpapers/` são de uso comum sob Creative Commons Atribuição 4.0 Internacional (CC BY 4.0): pode baixar, usar, modificar e redistribuir, mantendo o crédito a Rodrigo da Costa (Draxyrius) / Draxyrius Tech e indicando alterações. Detalhes em [wallpapers/LICENSE.md](wallpapers/LICENSE.md).
 
-A reserva das marcas "DRX OS" e "Draxyrius" está detalhada em [NOTICE.md](NOTICE.md).
+Isso não licencia as marcas do projeto. Os nomes "DRX OS", "Draxyrius" e "Draxyrius Tech", o dragão origami, o dragão DRX animado, o vórtice, os letreiros e a identidade visual são marcas e identidade da Draxyrius Tech e do DRX OS. Versões modificadas não podem ser apresentadas como oficiais nem usar esses elementos como marca própria sem autorização. O dragão animado dos vídeos também não está sob a licença de uso comum dos wallpapers.
+
+A reserva completa está em [NOTICE.md](NOTICE.md).

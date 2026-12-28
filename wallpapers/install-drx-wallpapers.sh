@@ -52,7 +52,7 @@ for file in "${wallpapers[@]}"; do
   echo "Instalado: $BACKGROUNDS_DIR/$name"
 done
 
-for doc in README.md wallpapers.yaml credits.md SHA256SUMS; do
+for doc in README.md LICENSE.md wallpapers.yaml credits.md SHA256SUMS; do
   if [[ -f "$SOURCE_DIR/$doc" ]]; then
     install -m 0644 "${owner_args[@]}" "$SOURCE_DIR/$doc" "$DOC_DIR/$doc"
   fi

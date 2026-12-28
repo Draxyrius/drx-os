@@ -1,0 +1,55 @@
+name: Wallpaper
+description: Propor wallpaper novo, melhorar uma imagem ou recuperar arte histórica
+labels: [melhoria]
+body:
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo de proposta
+      options:
+        - Wallpaper novo
+        - Melhoria de imagem existente
+        - Arte histórica
+        - Pacote de wallpapers
+    validations:
+      required: true
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Qual é a ideia?
+      description: Descreva a arte, o clima visual e onde ela funcionaria bem no DRX OS.
+    validations:
+      required: true
+  - type: textarea
+    id: previa
+    attributes:
+      label: Prévia da imagem
+      description: Anexe a imagem na Issue ou cole o link da prévia.
+    validations:
+      required: true
+  - type: input
+    id: credito
+    attributes:
+      label: Como você quer ser creditado?
+      description: Nome, apelido ou empresa que deve aparecer nos créditos se a arte for aceita.
+    validations:
+      required: true
+  - type: dropdown
+    id: ia
+    attributes:
+      label: A imagem foi feita ou melhorada com IA?
+      options:
+        - Sim, com IA
+        - Não, arte manual ou foto própria
+        - Mistura de IA com edição manual
+    validations:
+      required: true
+  - type: checkboxes
+    id: licenca
+    attributes:
+      label: Licença e marcas
+      options:
+        - label: Aceito publicar a contribuição como wallpaper de uso comum sob CC BY 4.0, com meu crédito registrado.
+          required: true
+        - label: Entendo que dragão, vórtice, letreiros e nomes do DRX OS e da Draxyrius Tech são marcas reservadas e não viram marca minha.
+          required: true

@@ -9,4 +9,8 @@ Estes arquivos são material de apresentação e arquivo do projeto. Eles não s
 
 Checksums SHA-256 em [SHA256SUMS](SHA256SUMS).
 
-Os nomes “DRX OS” e “Draxyrius”, o logotipo do dragão e a identidade visual são reservados conforme [../../NOTICE.md](../../NOTICE.md). A licença específica destes vídeos ainda será definida pelo projeto.
+## Autoria e proteção
+
+O dragão DRX animado é fruto de cerca de um ano de inspiração, ideias e direção criativa de Rodrigo da Costa (Draxyrius), desenvolvido com auxílio de três IAs. Ele é personagem, mascote e marca da Draxyrius Tech e do DRX OS.
+
+Estes vídeos não estão sob a licença de uso comum dos wallpapers. Direitos reservados a Rodrigo da Costa (Draxyrius) / Draxyrius Tech. Reutilização, modificação ou redistribuição fora da simples visualização e do download para conhecer o projeto depende de autorização. Detalhes em [../../NOTICE.md](../../NOTICE.md).
